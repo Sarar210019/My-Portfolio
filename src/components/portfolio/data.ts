@@ -1,4 +1,5 @@
 export const profile = {
+<<<<<<< HEAD
   name: "Md. Shihab Sarar",
   role: "Full-Stack Developer",
   tagline:
@@ -9,6 +10,19 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/md-shihab-sarar",
   github: "https://github.com/md-shihab-sarar",
   resume: "/Shihab-Sarar-Resume.pdf",
+=======
+  name: "Md.Shihab Sarar",
+  role: "Full-Stack Developer",
+  tagline:
+    "Professional in building responsive web apps and ML projects with React, Node.js, and Python.",
+  location: "Mohammadpur, Dhaka, Bangladesh",
+  email: "shihabsarar8@gmail.com",
+  phone: "+8801954984173",
+  linkedin: "https://www.linkedin.com/in/md-shihab-sarar-a69222221/",
+  github: "https://github.com/Sarar210019/",
+  resume: "/Shihab-Sarar-Resume.pdf",
+  image: "/profile1.jpg",
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
 };
 
 export const skillGroups: { label: string; items: string[] }[] = [
@@ -36,7 +50,11 @@ export const projects: Project[] = [
       "Improved reliability through systematic debugging and performance tuning.",
     ],
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Leaflet.js", "Tailwind"],
+<<<<<<< HEAD
     links: [{ label: "GitHub", href: "https://github.com/md-shihab-sarar" }],
+=======
+    links: [{ label: "Live Demo", href: "https://medzy-healthtracker.onrender.com" }, { label: "GitHub", href: "https://github.com/Sarar210019/Medzy-Project-CSE400" }],
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
   },
   {
     title: "3D Space Shooter Game",
@@ -46,7 +64,11 @@ export const projects: Project[] = [
       "Optimized game logic with object-oriented programming.",
     ],
     tech: ["Python", "OpenGL"],
+<<<<<<< HEAD
     links: [{ label: "GitHub", href: "https://github.com/md-shihab-sarar" }],
+=======
+    links: [{ label: "GitHub", href: "https://github.com/Sarar210019/3D-Space-Shooter-Game" }],
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
   },
   {
     title: "Brain Tumor MRI Segmentation",
@@ -56,7 +78,11 @@ export const projects: Project[] = [
       "Trained with Dice-BCE loss + AdamW; reached 0.48 Val Dice and 0.33 mIoU.",
     ],
     tech: ["PyTorch", "Python", "NumPy", "Pandas"],
+<<<<<<< HEAD
     links: [{ label: "Colab", href: "#" }, { label: "GitHub", href: "https://github.com/md-shihab-sarar" }],
+=======
+    links: [{ label: "Google", href: "https://colab.research.google.com/drive/1XPCF-jvTmO280hawr0lUEPU7tlc_-jwc?usp=sharing" }, { label: "GitHub", href: "https://github.com/Sarar210019/Brain-Tumor-MRI-Image-Classification-Segmentation" }],
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
   },
   {
     title: "Depression Severity Predictor",
@@ -66,7 +92,11 @@ export const projects: Project[] = [
       "Best MLP reached ~90% accuracy and 0.99 AUC.",
     ],
     tech: ["Python", "scikit-learn", "NumPy", "Pandas"],
+<<<<<<< HEAD
     links: [{ label: "Colab", href: "#" }, { label: "GitHub", href: "https://github.com/md-shihab-sarar" }],
+=======
+    links: [{ label: "Colab", href: "https://colab.research.google.com/drive/12eTK863uQA8ZGF2uXi3pikn2-3LpwDp2?usp=sharing" }, { label: "GitHub", href: "https://github.com/Sarar210019/Depression-Severity-Predictor" }],
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
   },
 ];
 
@@ -114,7 +144,11 @@ export const education = [
     detail: "GPA 5.00 / 5.00",
   },
   {
+<<<<<<< HEAD
     school: "Gaibandha Govt. Boys' High School",
+=======
+    school: "Gaibandha Govt. Boys' High School, Gaibandha",
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
     degree: "Senior Secondary School Certificate",
     period: "2018",
     detail: "GPA 5.00 / 5.00",
@@ -122,10 +156,19 @@ export const education = [
 ];
 
 export const navItems = [
+<<<<<<< HEAD
   { id: "about", label: "about" },
   { id: "skills", label: "skills" },
   { id: "projects", label: "projects" },
   { id: "experience", label: "experience" },
   { id: "education", label: "education" },
   { id: "contact", label: "contact" },
+=======
+  { id: "about", label: "About" },
+  { id: "skills", label: "Skills" },
+  { id: "projects", label: "Projects" },
+  { id: "experience", label: "Experience" },
+  { id: "education", label: "Education" },
+  { id: "contact", label: "Contact" },
+>>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
 ];
