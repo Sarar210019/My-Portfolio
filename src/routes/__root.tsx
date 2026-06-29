@@ -78,10 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Md. Shihab Sarar — Full-Stack Developer" },
-      { name: "description", content: "Portfolio of Md. Shihab Sarar, a Computer Science graduate from BRAC University building full-stack web applications with React, Node.js, and Python." },
+      {
+        name: "description",
+        content:
+          "Portfolio of Md. Shihab Sarar, a Computer Science graduate from BRAC University building full-stack web applications with React, Node.js, and Python.",
+      },
       { name: "author", content: "Md. Shihab Sarar" },
       { property: "og:title", content: "Md. Shihab Sarar — Full-Stack Developer" },
-      { property: "og:description", content: "CSE graduate building responsive web apps and ML projects. React · Node.js · Python." },
+      {
+        property: "og:description",
+        content:
+          "CSE graduate building responsive web apps and ML projects. React · Node.js · Python.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
     ],

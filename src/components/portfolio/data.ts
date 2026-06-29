@@ -14,7 +14,10 @@ export const profile = {
 
 export const skillGroups: { label: string; items: string[] }[] = [
   { label: "Languages", items: ["JavaScript", "Python", "C", "SQL", "Assembly", "Verilog"] },
-  { label: "Web", items: ["React.js", "Node.js", "Express.js", "HTML", "CSS", "Tailwind", "Postman"] },
+  {
+    label: "Web",
+    items: ["React.js", "Node.js", "Express.js", "HTML", "CSS", "Tailwind", "Postman"],
+  },
   { label: "Databases", items: ["MongoDB", "MySQL"] },
   { label: "Tools", items: ["Git", "GitHub", "LaTeX", "Google Colab", "Kaggle", "Quartus"] },
   { label: "Focus", items: ["API Integration", "AI Integration", "Debugging", "System Analysis"] },
@@ -31,17 +34,22 @@ export type Project = {
 export const projects: Project[] = [
   {
     title: "Medzy — Medicine Availability Tracker",
-    blurb: "Responsive web platform to locate medical services and check medicine availability in real time.",
+    blurb:
+      "Responsive web platform to locate medical services and check medicine availability in real time.",
     bullets: [
       "Built frontend features and integrated REST APIs for secure auth and live data.",
       "Improved reliability through systematic debugging and performance tuning.",
     ],
     tech: ["React.js", "Node.js", "Express.js", "MongoDB", "Leaflet.js", "Tailwind"],
-    links: [{ label: "Live Demo", href: "https://medzy-healthtracker.onrender.com" }, { label: "GitHub", href: "https://github.com/Sarar210019/Medzy-Project-CSE400" }],
+    links: [
+      { label: "Live Demo", href: "https://medzy-healthtracker.onrender.com" },
+      { label: "GitHub", href: "https://github.com/Sarar210019/Medzy-Project-CSE400" },
+    ],
   },
   {
     title: "3D Space Shooter Game",
-    blurb: "A 3D space shooter with enemy AI, progressive difficulty, collision detection, and scoring.",
+    blurb:
+      "A 3D space shooter with enemy AI, progressive difficulty, collision detection, and scoring.",
     bullets: [
       "Designed custom 3D models and procedurally generated environments.",
       "Optimized game logic with object-oriented programming.",
@@ -57,7 +65,16 @@ export const projects: Project[] = [
       "Trained with Dice-BCE loss + AdamW; reached 0.48 Val Dice and 0.33 mIoU.",
     ],
     tech: ["PyTorch", "Python", "NumPy", "Pandas"],
-    links: [{ label: "Google", href: "https://colab.research.google.com/drive/1XPCF-jvTmO280hawr0lUEPU7tlc_-jwc?usp=sharing" }, { label: "GitHub", href: "https://github.com/Sarar210019/Brain-Tumor-MRI-Image-Classification-Segmentation" }],
+    links: [
+      {
+        label: "Google",
+        href: "https://colab.research.google.com/drive/1XPCF-jvTmO280hawr0lUEPU7tlc_-jwc?usp=sharing",
+      },
+      {
+        label: "GitHub",
+        href: "https://github.com/Sarar210019/Brain-Tumor-MRI-Image-Classification-Segmentation",
+      },
+    ],
   },
   {
     title: "Depression Severity Predictor",
@@ -67,7 +84,13 @@ export const projects: Project[] = [
       "Best MLP reached ~90% accuracy and 0.99 AUC.",
     ],
     tech: ["Python", "scikit-learn", "NumPy", "Pandas"],
-    links: [{ label: "Colab", href: "https://colab.research.google.com/drive/12eTK863uQA8ZGF2uXi3pikn2-3LpwDp2?usp=sharing" }, { label: "GitHub", href: "https://github.com/Sarar210019/Depression-Severity-Predictor" }],
+    links: [
+      {
+        label: "Colab",
+        href: "https://colab.research.google.com/drive/12eTK863uQA8ZGF2uXi3pikn2-3LpwDp2?usp=sharing",
+      },
+      { label: "GitHub", href: "https://github.com/Sarar210019/Depression-Severity-Predictor" },
+    ],
   },
 ];
 
@@ -95,9 +118,7 @@ export const experience = [
     org: "Josephite Math Club",
     role: "Executive Member",
     period: "Jul 2018 — Nov 2019",
-    points: [
-      "Coordinated decorations and exam logistics for 500+ Olympiad participants.",
-    ],
+    points: ["Coordinated decorations and exam logistics for 500+ Olympiad participants."],
   },
 ];
 

@@ -101,7 +101,7 @@ export function Nav() {
               rel="noreferrer"
               className="mt-2 py-3 text-accent"
             >
-              Resume.pdf →
+              resume.pdf →
             </a>
           </nav>
         </div>

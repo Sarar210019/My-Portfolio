@@ -15,9 +15,17 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Md. Shihab Sarar — Full-Stack Developer" },
-      { name: "description", content: "Portfolio of Md. Shihab Sarar, a Computer Science graduate from BRAC University building responsive full-stack web apps and ML projects." },
+      {
+        name: "description",
+        content:
+          "Portfolio of Md. Shihab Sarar, a Computer Science graduate from BRAC University building responsive full-stack web apps and ML projects.",
+      },
       { property: "og:title", content: "Md. Shihab Sarar — Full-Stack Developer" },
-      { property: "og:description", content: "CSE graduate building responsive web apps and ML projects. React · Node.js · Python." },
+      {
+        property: "og:description",
+        content:
+          "CSE graduate building responsive web apps and ML projects. React · Node.js · Python.",
+      },
     ],
   }),
   component: Index,
