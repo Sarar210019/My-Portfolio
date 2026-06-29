@@ -8,10 +8,7 @@
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
-<<<<<<< HEAD
-=======
     "watch": "nodemon --watch src --ext ts,tsx,js,jsx --exec \"npm run dev\"",
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
     "lint": "eslint .",
     "format": "prettier --write ."
   },
@@ -85,10 +82,7 @@
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^15.15.0",
     "nitro": "3.0.260603-beta",
-<<<<<<< HEAD
-=======
     "nodemon": "^3.1.14",
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
     "prettier": "^3.7.3",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",

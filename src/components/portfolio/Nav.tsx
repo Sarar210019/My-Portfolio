@@ -37,13 +37,6 @@ export function Nav() {
       }`}
     >
       <div className="mx-auto max-w-6xl px-6 h-16 flex items-center justify-between">
-<<<<<<< HEAD
-        <a href="#top" className="font-mono text-sm tracking-tight">
-          <span className="text-accent">~/</span>shihab
-        </a>
-        <nav className="hidden md:flex items-center gap-1 font-mono text-xs">
-          {navItems.map((n, i) => (
-=======
         <a
           href="#top"
           className="group relative inline-flex items-center gap-2 font-mono text-sm tracking-tight text-foreground transition-transform duration-300 hover:-translate-y-0.5"
@@ -62,7 +55,6 @@ export function Nav() {
         </a>
         <nav className="hidden md:flex items-center gap-1 font-mono text-xs">
           {navItems.map((n) => (
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
             <a
               key={n.id}
               href={`#${n.id}`}
@@ -70,11 +62,7 @@ export function Nav() {
                 active === n.id ? "text-foreground" : "text-muted-foreground"
               }`}
             >
-<<<<<<< HEAD
-              <span className="text-accent">0{i + 1}.</span> {n.label}
-=======
               {n.label}
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
             </a>
           ))}
           <a
@@ -83,11 +71,7 @@ export function Nav() {
             rel="noreferrer"
             className="ml-2 px-3 py-2 rounded-md border border-accent/40 text-accent hover:bg-accent/10 transition-colors"
           >
-<<<<<<< HEAD
-            resume.pdf
-=======
             Resume.pdf
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
           </a>
         </nav>
         <button
@@ -101,22 +85,14 @@ export function Nav() {
       {open && (
         <div className="md:hidden border-t border-border bg-background/95 backdrop-blur">
           <nav className="flex flex-col p-4 font-mono text-sm">
-<<<<<<< HEAD
-            {navItems.map((n, i) => (
-=======
             {navItems.map((n) => (
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
               <a
                 key={n.id}
                 href={`#${n.id}`}
                 onClick={() => setOpen(false)}
                 className="py-3 text-muted-foreground hover:text-foreground"
               >
-<<<<<<< HEAD
-                <span className="text-accent">0{i + 1}.</span> {n.label}
-=======
                 {n.label}
->>>>>>> 2f10a22 (Polished portfolio and deployment-ready updates)
               </a>
             ))}
             <a
@@ -125,7 +101,7 @@ export function Nav() {
               rel="noreferrer"
               className="mt-2 py-3 text-accent"
             >
-              resume.pdf →
+              Resume.pdf →
             </a>
           </nav>
         </div>
